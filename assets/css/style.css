@@ -325,3 +325,4 @@ h1,h2,h3,h4{margin:0;line-height:1.3}
   .pcs{display:block;left:50%;top:238px;translate:-50% 0;width:330px;height:200px}.pc{width:126px;padding:6px 6px 3px}.pc img{height:118px}.pc b{font-size:19px}
   .pc:nth-child(1){top:22px}.pc:nth-child(2){left:102px}.pc:nth-child(3){top:26px}
 }
+@media (max-width:640px){.pcs{top:254px}.hero-in{min-height:486px}}
