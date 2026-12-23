@@ -24,7 +24,7 @@ h1,h2,h3,h4{margin:0;line-height:1.3}
 .btn-sm{height:40px;padding:0 18px;font-size:14px}.btn-full{width:100%}
 .eb{display:block;font-size:13px;font-weight:700;letter-spacing:.5px;color:var(--y-d);margin-bottom:4px}
 .shead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:24px;flex-wrap:wrap}
-.shead h2,.hajj h2,.about h2{font:700 clamp(26px,3vw,36px)/1.25 "Reem Kufi","Cairo",sans-serif;color:var(--navy)}
+.shead h2,.hajj h2,.about h2{font:700 clamp(26px,3vw,36px)/1.25 "Lalezar","Cairo",sans-serif;color:var(--navy)}
 .sub{color:var(--ink-2);margin:4px 0 0}.sub-w{color:#d8dee8}
 .msg{margin:10px 0 0;font-weight:700;font-size:14px;min-height:1em}.msg.is-ok{color:var(--ok)}.msg.is-err{color:var(--red)}
 .badge{position:absolute;top:-6px;left:-6px;min-width:19px;height:19px;padding:0 5px;border-radius:10px;background:var(--y);color:var(--navy-d);font:800 11px/19px "Cairo";text-align:center;transform:scale(0);transition:transform .25s}
@@ -36,7 +36,7 @@ h1,h2,h3,h4{margin:0;line-height:1.3}
 .hd-in{display:flex;align-items:center;gap:26px;height:74px}
 .logo{display:flex;align-items:center;gap:10px}
 .logo-ic{width:42px;height:42px;fill:none;stroke:var(--y);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}
-.logo b{display:block;font:700 23px/1 "Reem Kufi","Cairo",sans-serif}
+.logo b{display:block;font:700 23px/1 "Lalezar","Cairo",sans-serif}
 .logo small{display:block;font-size:9px;letter-spacing:1px;color:var(--y);margin-top:3px}
 .nav{display:flex;gap:24px;font-weight:600;font-size:15px;margin-inline-start:auto}
 .nav a{opacity:.85}.nav a:hover,.nav a.is-on{opacity:1;color:var(--y)}
@@ -50,11 +50,11 @@ h1,h2,h3,h4{margin:0;line-height:1.3}
 /* hero + search */
 .hero{position:relative;background:linear-gradient(270deg,rgba(10,30,49,.9) 0%,rgba(10,30,49,.55) 50%,rgba(10,30,49,.15)),var(--bg,var(--navy)) center 60%/cover;color:#fff;padding-top:clamp(40px,7vw,90px)}
 .hero-in{position:relative;padding-bottom:110px}
-.hero h1{font:700 clamp(36px,5.6vw,64px)/1.2 "Reem Kufi","Cairo",sans-serif}
+.hero h1{font:700 clamp(36px,5.6vw,64px)/1.2 "Lalezar","Cairo",sans-serif}
 .hero h1 em{font-style:normal;color:var(--y)}
 .hero p{max-width:520px;color:#e2e8f0;font-size:17px;margin:14px 0 0}
 .hero .eb{color:var(--y)}
-.scrawl{position:absolute;left:0;top:0;font:700 clamp(20px,2.2vw,30px)/1.3 "Reem Kufi",sans-serif;color:#fff;opacity:.9;transform:rotate(-6deg);text-align:center}
+.scrawl{position:absolute;left:0;top:0;font:700 clamp(20px,2.2vw,30px)/1.3 "Lalezar",sans-serif;color:#fff;opacity:.9;transform:rotate(-6deg);text-align:center}
 .sbox{position:relative;z-index:2;transform:translateY(50%);margin-top:-90px;background:#fff;color:var(--ink);border-radius:18px;box-shadow:0 22px 50px rgba(10,30,49,.22)}
 .stabs{display:flex;gap:4px;padding:10px 12px 0;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
 .stabs button{display:flex;align-items:center;gap:8px;padding:12px 18px;font-weight:700;font-size:15px;color:var(--ink-2);border-bottom:3px solid transparent;white-space:nowrap}
@@ -154,7 +154,7 @@ h1,h2,h3,h4{margin:0;line-height:1.3}
 .stats{display:flex;gap:28px;flex-wrap:wrap}.stats b{display:block;font-size:24px;color:var(--navy)}.stats small{color:var(--ink-2)}
 .cta{background:linear-gradient(270deg,rgba(10,30,49,.95) 40%,rgba(10,30,49,.5)),var(--bg,var(--navy)) center/cover;color:#fff;padding-block:50px}
 .cta-in{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
-.cta h2{font:700 clamp(24px,2.8vw,32px)/1.3 "Reem Kufi","Cairo",sans-serif}.cta p{color:#d8dee8;margin:6px 0 0}
+.cta h2{font:700 clamp(24px,2.8vw,32px)/1.3 "Lalezar","Cairo",sans-serif}.cta p{color:#d8dee8;margin:6px 0 0}
 .cta-b{display:flex;gap:12px;flex-wrap:wrap}
 .ft{background:var(--navy-d);color:#c4cdd8;font-size:14px;padding-top:46px}
 .ft-in{display:grid;grid-template-columns:1.4fr .8fr .9fr 1.4fr;gap:30px;padding-bottom:28px}
@@ -301,4 +301,27 @@ h1,h2,h3,h4{margin:0;line-height:1.3}
   .hero h1{font-size:clamp(52px,14vw,70px);line-height:1.1}.hero p{font-size:16px}
   .hero-in{min-height:500px;padding-bottom:0}
   #busForm{display:none}#busForm.is-on{display:grid;grid-template-columns:1fr 1fr;gap:10px}#busForm .swap{position:absolute;display:none}#busForm .sbtn{grid-column:1/-1}
+}
+
+/* ---- sunset hero with postcards ---- */
+.shead h2,.hajj h2,.about h2{font-weight:400;font-size:clamp(32px,3.7vw,46px);line-height:1.2}
+.hero h1,.logo b{font-weight:400}.logo b{font-size:27px}
+.hd{position:absolute;inset:0 0 auto;background:none;backdrop-filter:none}.hd.is-stuck{position:fixed;background:var(--navy-d)}
+.hero{padding-top:120px;background:linear-gradient(270deg,rgba(24,12,14,.72) 0%,rgba(24,12,14,.3) 48%,rgba(24,12,14,0) 80%),linear-gradient(180deg,rgba(24,12,14,.6),rgba(24,12,14,0) 24%),var(--bg,#5a2c1c) 50% 30%/cover}
+.hero-in{min-height:400px;padding-bottom:120px}
+.hero h1{font-size:clamp(60px,7.6vw,112px);line-height:1.06;text-shadow:0 2px 24px rgba(24,12,14,.35)}.hero h1 em{color:#ffc857}
+.hero p{font-size:19px;max-width:430px;color:#fff;margin-top:12px}
+.btn-y,.cicon{background:#ffc857}.btn-y:hover{background:#ffb92e}
+.pcs{position:absolute;left:max(4vw,16px);top:6px;width:430px;height:310px}
+.pc{position:absolute;width:188px;background:#fff;padding:9px 9px 6px;border-radius:6px;box-shadow:0 20px 40px rgba(24,12,14,.4);color:var(--navy);text-align:center}
+.pc img{width:100%;height:190px;object-fit:cover;border-radius:3px}.pc b{font:400 25px/1.5 "Lalezar","Cairo",sans-serif}
+.pc:nth-child(1){right:0;top:40px;rotate:6deg}.pc:nth-child(2){left:120px;top:0;rotate:-3deg;z-index:1}.pc:nth-child(3){left:0;top:58px;rotate:-10deg}
+.sbox{border-radius:22px}.sbtn{border-radius:14px}
+@media (max-width:1100px){.pcs{display:none}}
+@media (max-width:640px){
+  .hero{padding-top:92px;background:linear-gradient(180deg,rgba(24,12,14,.74) 0,rgba(24,12,14,.4) 250px,rgba(24,12,14,0) 420px,rgba(24,12,14,0) 600px,#2a1410 860px),var(--bg,#5a2c1c) 64% 0/auto 880px no-repeat #2a1410;padding-bottom:22px}
+  .hero-in{min-height:470px;padding-bottom:0;text-align:center}.hero h1{font-size:clamp(62px,17vw,84px);line-height:1.04}
+  .hero p{font-size:17px;margin-inline:auto;max-width:330px}
+  .pcs{display:block;left:50%;top:238px;translate:-50% 0;width:330px;height:200px}.pc{width:126px;padding:6px 6px 3px}.pc img{height:118px}.pc b{font-size:19px}
+  .pc:nth-child(1){top:22px}.pc:nth-child(2){left:102px}.pc:nth-child(3){top:26px}
 }
